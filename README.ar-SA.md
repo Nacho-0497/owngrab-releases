@@ -4,7 +4,7 @@
 
 <p align="center">نزّل الفيديو والصوت من رابط، مباشرة على جهاز الكمبيوتر.<br>مجاني، بلا حسابات وبلا إعلانات.</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.es-MX.md">Español</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.uk-UA.md">Українська</a> · <b>العربية</b></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.es-MX.md">Español</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.uk-UA.md">Українська</a> · <b>العربية</b></p>
 
 <p align="center"><a href="https://github.com/Nacho-0497/owngrab-releases/releases/latest/download/OwnGrab_x64-setup.exe"><img src="images/download-ar-SA.png" width="400" alt="تنزيل لنظام Windows"></a></p>
 

@@ -4,7 +4,7 @@
 
 <p align="center">Download video and audio from a link, right on your computer.<br>Free, no accounts, no ads.</p>
 
-<p align="center"><b>English</b> · <a href="README.es-MX.md">Español</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.uk-UA.md">Українська</a> · <a href="README.ar-SA.md">العربية</a></p>
+<p align="center"><b>English</b> · <a href="README.es-MX.md">Español</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.ru-RU.md">Русский</a> · <a href="README.uk-UA.md">Українська</a> · <a href="README.ar-SA.md">العربية</a></p>
 
 <p align="center"><a href="https://github.com/Nacho-0497/owngrab-releases/releases/latest/download/OwnGrab_x64-setup.exe"><img src="images/download-en-US.png" width="400" alt="Download for Windows"></a></p>
 

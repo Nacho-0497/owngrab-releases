@@ -4,7 +4,7 @@
 
 <p align="center">Завантажуйте відео й аудіо за посиланням просто на своєму комп’ютері.<br>Безкоштовно, без облікових записів і без реклами.</p>
 
-<p align="center"><a href="README.md">English</a> · <a href="README.es-MX.md">Español</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.pt-BR.md">Português (Brasil)</a> · <a href="README.ru-RU.md">Русский</a> · <b>Українська</b> · <a href="README.ar-SA.md">العربية</a></p>
+<p align="center"><a href="README.md">English</a> · <a href="README.es-MX.md">Español</a> · <a href="README.de-DE.md">Deutsch</a> · <a href="README.pt-BR.md">Português</a> · <a href="README.ru-RU.md">Русский</a> · <b>Українська</b> · <a href="README.ar-SA.md">العربية</a></p>
 
 <p align="center"><a href="https://github.com/Nacho-0497/owngrab-releases/releases/latest/download/OwnGrab_x64-setup.exe"><img src="images/download-uk-UA.png" width="400" alt="Завантажити для Windows"></a></p>
 
